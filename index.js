@@ -35,7 +35,7 @@ async function loadPlayersData() {
 
 
 function updateCountdown() {
-    const deadline = new Date('2025-12-23T06:00:00Z');
+    const deadline = new Date('2026-12-28T06:00:00Z');
     const now = new Date();
     const difference = deadline - now;
 
