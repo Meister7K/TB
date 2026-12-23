@@ -4,7 +4,7 @@ let previousPoints = {
     userTwo: null
 };
 
-const leagueId = '1257435848459173888';
+const leagueId = '1389737778622795776'; //edit
 const loserBracket = `https://api.sleeper.app/v1/league/${leagueId}/losers_bracket`
 const week_15 = `https://api.sleeper.app/v1/league/${leagueId}/matchups/15`;
 const week_16 = `https://api.sleeper.app/v1/league/${leagueId}/matchups/16`; 
@@ -14,10 +14,10 @@ const leagueURL = `https://api.sleeper.app/v1/league/${leagueId}`;
 const rostersURL = `https://api.sleeper.app/v1/league/${leagueId}/rosters`;
 const usersURL = `https://api.sleeper.app/v1/league/${leagueId}/users`;
 const diff = 0;
-const userOne = "863476197265354752";
-const userTwo = "861336657507532800";
-const userOneRosterId = 3;
-const userTwoRosterId = 4;
+const userOne = "873581177716563968"; //edit
+const userTwo = "996205199675052032";//edit
+const userOneRosterId = 2;//edit
+const userTwoRosterId = 6;//edit
 
 async function loadPlayersData() {
     try {
@@ -100,8 +100,8 @@ async function loadMatchupData() {
         const matchupContainer = document.getElementById('matchupContainer');
         matchupContainer.innerHTML = ''; 
 
-        renderTeam(userOneWeek15, userOneWeek16, 'Evan_Hink');
-        renderTeam(userTwoWeek15, userTwoWeek16, 'Matt_Springer');
+        renderTeam(userOneWeek15, userOneWeek16, 'Karl_Finkel');//edit
+        renderTeam(userTwoWeek15, userTwoWeek16, 'Jack_Puncochar');//edit
 
         let userOnePoints = (userOneWeek15.points + userOneWeek16.points) - diff;
         let userTwoPoints = userTwoWeek15.points + userTwoWeek16.points;
